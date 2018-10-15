@@ -12,7 +12,7 @@ In this first exercise, we will be implementing the most famous beginner program
 
 # Hardware Introduction
 
-.. figure:: ../../_static/esp32-devkitc-v2-functional-overview.png
+![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/PCB_LED_sketch.png)
 ​    :align: center
 ​    :alt: ESP32-DevKitC V2 board layout
 ​    :figclass: align-center
