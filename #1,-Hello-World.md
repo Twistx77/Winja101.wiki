@@ -11,8 +11,10 @@ In this first exercise, we will be implementing the most famous beginner program
 5. Program the board using the USB port.
 
 # Hardware Introduction
-
+Regarding the hardware used in this excersi
 
 ![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED.png)
+![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED_ESP32.png)
 ![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/PCB_LED_sketch.png)
+
 
