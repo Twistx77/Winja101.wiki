@@ -39,7 +39,7 @@ You can see that in the silkscreen (white text in the real board) there is writt
 
 
 
-#Code 
+# Code 
 The code in this exercise will have the basic structure of an Arduino sketch.
 ```C++
 
