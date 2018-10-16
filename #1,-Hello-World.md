@@ -28,11 +28,8 @@ You can see that in the silkscreen (white text in the real board) there is writt
 > 1. The current we want for the LED which will be determined by the light we want the LED to emit and the limits given by the datasheet.
 > 2. The voltage drop of the LED given in the datasheet. (Always the works case which is the lowest value since the lower it is the more current will flow through the LED and thus the more possible it is to be burnt),
 > 3. The voltage different in the entire brunch from the top of the resistor ( 3.3V of the supply) and the voltage in the ESP32 IO17 pin when it is *LOW* (~ 0V).
-
-> In this case the current we want to flow through the LED is 1 mA (miliAmperes), the drop of the LED (150060BS75000 model) at 1mA is 2.7V. We assume that the voltage in the ESP32 IO17 pin when is *LOW*  is 0V and since our supply voltage is 3.3V we can calculate the resistor using Ohm's Law ( V = I*R ) and isolate R to get the value of the resistor needed: 
- 
+> In this case the current we want to flow through the LED is 1 mA (miliAmperes), the drop of the LED (150060BS75000 model) at 1mA is 2.7V. We assume that the voltage in the ESP32 IO17 pin when is *LOW*  is 0V and since our supply voltage is 3.3V we can calculate the resistor using Ohm's Law ( V = I*R ) and isolate R to get the value of the resistor needed:  
  > 'R = V/I   R = (3.3V - 2.7V) /5mA)  R = 0.6V/0.001A   R = 600' 
-
 > So the value of the resistor needed is 600 Ohms.
 
 
