@@ -75,7 +75,7 @@ In the last section of the code, void loop(), we add the things we want the boar
   digitalWrite(pinLED, HIGH); // Turns the LED OFF  
   delay(LED_DELAY);           // Waits LED_DELAY miliseconds, in this case 1000     
 ```  
-
+It is important to remark that the LED turns on when the IO17 is set to low (Inverse Logic) because of the way it is connected in the hardware as it is explained above.
                    
 
   
