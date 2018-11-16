@@ -1,11 +1,11 @@
 # Winja Lab Guide #1, Hello World!
 
-In this first exercise, we will be implementing the most famous beginner program, the Hello World, using in the **Winja 101** which will basically blink a LED at a desired rate. This will allow you to get comfortable with the programming environment and the basics of the board.
+In this first exercise, we will be implementing the most famous beginner program, the Hello World, which in hardware basically means to blink a LED. We will be using the **Winja 101** to blink a LED at a desired rate. This will allow you to get comfortable with the programming environment and the basics of the board.
 
 # Objectives
 
 1. Learn the basic structure of an Arduino Sketch.
-2. Learn to control basic IO pins.
+2. Learn how to control a digital output pin.
 3. Learn the basics about LEDs. 
 4. Using delays.
 5. Program the board using the USB port.
@@ -36,15 +36,11 @@ You can see that in the silkscreen (white text in the real board) there is writt
 > So the value of the resistor needed is 600 Ohms.
 
 
-
-
-
 # Code 
 The code in this exercise will have the basic structure of an Arduino sketch.
 ```C++
 
 #define LED_DELAY 1000;
-
 
 const int pinLED = IO17;
 
@@ -62,7 +58,6 @@ void loop() {
 
 The first line `#define LED_DELAY 1000` just defines a constant named LED_DELAY with the value of 500. This is used later to set the time between LED state changes, this way if you have many places in the code where you use it and you want to change it values you will only have to change it in this part of the code. It also helps to make the code more readable.
 
-
 `const int pinLED = IO17;` defines also a constant but in this case the pin that we will be using to control the LED which is IO17 as we saw in the schematic above.
 
 The void setup() section of the code will execute what is inside of it only once every time the board is powered or reset so it is used to setup our hardware peripherals. In this case, we only need to set our IO17 pin to an output so we can set the value of the pin from a digital **HIGH** (~3.3V) to a digital **LOW** (~0V) and vice-versa thus making the LED turn ON and OFF. To do so we use `pinMode(pinLED, OUTPUT);`
@@ -76,22 +71,5 @@ In the last section of the code, void loop(), we add the things we want the boar
   delay(LED_DELAY);           // Waits LED_DELAY miliseconds, in this case 1000     
 ```  
 It is important to remark that the LED turns on when the IO17 is set to low (Inverse Logic) because of the way it is connected in the hardware as it is explained above.
-                   
 
-  
-
-First part we have is the part of the code where we include other codes like libraries or other parts of our code. This is the linking senction.
-```C++
-#include <WinjaCom.h>"
-```
-The second section, is the Definitions section in which we define constants with the directive #define
-
-```C++
-#define LED_PIN IO17"
-```
-After we define our constants we have the Global Declaration section where as it names indicates we declare all the variables that are global to out sketch. Which means they can be used by any function in our code.
-
-```C++
-int delayLED = 1000;
-```
 
