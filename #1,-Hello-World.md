@@ -9,10 +9,10 @@ In this first exercise, we will be implementing the most famous beginner program
 3. Learn the basics about LEDs. 
 4. Using delays.
 5. Program the board using the USB port.
-
+![](files/images/Schematic_LED.png)
 # Hardware Introduction
 The hardware used for this exercise is really simple since it only consists on three components, the LED (D3), the resistor (R17) and the ESP32 which will only be using a general purpose pin (IO17, Pin 28). In the schematic we can see that the ESP32 pin and the LED are connected using a label designed "LED" which basically connects both nodes electrically and it is used to reduce the number of lines in the schematic making in it easily readable. 
-![](files/images/Schematic_LED.png)
+
 ![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED.png)![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED_ESP32.png)
 
 
