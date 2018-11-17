@@ -10,7 +10,7 @@ In this second exercise we will be learning how to read a digital input which el
 
 
 # Hardware Introduction
-The hardware used for this exercise is really simple since it only consists on three components, the LED (D3), the resistor (R17) and the ESP32 which will only be using a general purpose pin (IO17, Pin 28). In the schematic we can see that the ESP32 pin and the LED are connected using a label designed "LED" which basically connects both nodes electrically and it is used to reduce the number of lines in the schematic making in it easily readable. 
+In this exercise we will be using the same hardware used in the first exercise, the LED (D3) with its resistor and also the user push button (BTN) and capacitor (C19). To control the LED, we will be using again the pin IO17 of the ESP32 and to read the state of the push button we will be using the pin IO16 as shown in the board.
 
 ![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED.png)![](https://github.com/Twistx77/Winja101/blob/master/docs/_static/lab-guides/Schematic_LED_ESP32.png)
 
